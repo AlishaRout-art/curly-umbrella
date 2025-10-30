@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Portfolio | Your Name</title>
+  <style>
+    /* ---------- Base Styles ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      perspective: 1000px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    /* ---------- Card Container ---------- */
+    .card-container {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: #0f3460;
+      width: 250px;
+      height: 320px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      transform-style: preserve-3d;
+      transform: rotateY(0deg);
+      transition: transform 1s;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: rotateY(180deg);
+    }
+
+    /* ---------- Card Front ---------- */
+    .front,
+    .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .front {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #0f3460, #1a1a2e);
+    }
+
+    .front img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #e94560;
+      margin-bottom: 15px;
+    }
+
+    .front h3 {
+      font-size: 1.4rem;
+      margin-bottom: 5px;
+      color: #e94560;
+    }
+
+    .front p {
+      font-size: 0.9rem;
+      color: #ddd;
+    }
+
+    /* ---------- Card Back ---------- */
+    .back {
+      background: #1a1a2e;
+      transform: rotateY(180deg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .back h4 {
+      color: #e94560;
+      margin-bottom: 10px;
+    }
+
+    .back p {
+      font-size: 0.85rem;
+      line-height: 1.4;
+      text-align: center;
+      color: #ccc;
+    }
+
+    .socials {
+      margin-top: 15px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .socials a {
+      color: #e94560;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: #fff;
+      transform: scale(1.1);
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>My 3D Portfolio</h1>
+  <div class="card-container">
+    <!-- Card 1 -->
+    <div class="card">
+      <div class="front">
+        <img src="https://i.imgur.com/qHq8d0N.png" alt="Profile" />
+        <h3>Your Name</h3>
+        <p>Front-End Developer</p>
+      </div>
+      <div class="back">
+        <h4>About Me</h4>
+        <p>I create modern, responsive web designs using HTML, CSS, and JavaScript. Passionate about UI/UX and clean interfaces.</p>
+        <div class="socials">
+          <a href="#">🌐</a>
+          <a href="#">💼</a>
+          <a href="#">📧</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <div class="front">
+        <img src="https://i.imgur.com/4YQp0xA.png" alt="Projects" />
+        <h3>Projects</h3>
+        <p>UI Designs & Web Apps</p>
+      </div>
+      <div class="back">
+        <h4>Recent Projects</h4>
+        <p>Netflix Clone, Weather Dashboard, Portfolio Site, and E-commerce Homepage.</p>
+        <div class="socials">
+          <a href="#">🔗</a>
+          <a href="#">💻</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <div class="front">
+        <img src="https://i.imgur.com/T8nZ3QV.png" alt="Skills" />
+        <h3>Skills</h3>
+        <p>Tech Stack</p>
+      </div>
+      <div class="back">
+        <h4>Core Skills</h4>
+        <p>HTML5, CSS3, JavaScript, React.js, Firebase, Git, UI/UX Design.</p>
+        <div class="socials">
+          <a href="#">⭐</a>
+          <a href="#">📘</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Your Name | Built with ❤️ using HTML & CSS</footer>
+</body>
+</html>
